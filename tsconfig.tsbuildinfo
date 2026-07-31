@@ -1,0 +1,1 @@
+{"version":"7.0.2","root":["./src/main.ts","./src/ratelimiter.ts","./src/test.ts"],"packageJsons":["./package.json"]}
