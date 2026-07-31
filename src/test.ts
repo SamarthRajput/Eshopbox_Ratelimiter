@@ -1,13 +1,13 @@
 import { RateLimiter } from "./rateLimiter";
 
 async function runTest(): Promise<void> {
-    let N = 6; 
+    let N = 5; 
     const limiter = new RateLimiter(N);
 
     let allowedCount = 0;
     let blockedCount = 0;
-
-    for (let i = 1; i <= 10; i++) {
+    let totalRequests = 10;
+    for (let i = 1; i <= totalRequests; i++) {
         const allowed = await limiter.allowRequest();
 
             // If allowed is true, then increase the allowedCount counter by 1
